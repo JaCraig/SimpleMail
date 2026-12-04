@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/SimpleMail/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([83674e9](https://www.github.com/JaCraig/SimpleMail/commit/83674e9f58ba64645884ac6e0317eb2d6d970103))
+
+### Other
+
+* Merge pull request #143 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([730b7d8](https://www.github.com/JaCraig/SimpleMail/commit/730b7d83a36078b8cbd89c2b5e351aea6ab46d03))
+* Change Dependabot workflow trigger to pull_request ([0eb9818](https://www.github.com/JaCraig/SimpleMail/commit/0eb98188cec72a0580a4b4862b930e1295506b7d))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/SimpleMail/releases/tag/v6.0.0) (2026-11-14)
 
